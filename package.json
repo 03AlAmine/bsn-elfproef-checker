@@ -1,0 +1,12 @@
+{
+  "name": "bsn-elfproef-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check a Dutch citizen service number (BSN) with the elfproef. Offline, dependency free, with notes on what it cannot tell you.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
